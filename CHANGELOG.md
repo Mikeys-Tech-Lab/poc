@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.15](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.14...PoC-v1.26.15) (2026-12-07)
+
+
+### Miscellaneous
+
+* **deps:** update github actions non-major ([#369](https://github.com/Mikeys-Tech-Lab/poc/issues/369)) ([dff1f7b](https://github.com/Mikeys-Tech-Lab/poc/commit/dff1f7bd3610a6fde9f91e37fcdfbbc68a42e358))
+
 ## [1.26.14](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.13...PoC-v1.26.14) (2026-10-27)
 
 
