@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.17](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.16...PoC-v1.26.17) (2026-12-07)
+
+
+### Miscellaneous
+
+* **deps:** update npm non-major ([#370](https://github.com/Mikeys-Tech-Lab/poc/issues/370)) ([f6da184](https://github.com/Mikeys-Tech-Lab/poc/commit/f6da184ec64fbd53e8a3f48676a06884b12ed373))
+
 ## [1.26.16](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.15...PoC-v1.26.16) (2026-12-07)
 
 

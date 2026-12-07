@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.10](https://github.com/Mikeys-Tech-Lab/poc/compare/ai-guidance-v0.8.9...ai-guidance-v0.8.10) (2026-12-07)
+
+
+### Miscellaneous
+
+* **deps:** update npm non-major ([#370](https://github.com/Mikeys-Tech-Lab/poc/issues/370)) ([f6da184](https://github.com/Mikeys-Tech-Lab/poc/commit/f6da184ec64fbd53e8a3f48676a06884b12ed373))
+
 ## [0.8.9](https://github.com/Mikeys-Tech-Lab/poc/compare/ai-guidance-v0.8.8...ai-guidance-v0.8.9) (2026-10-27)
 
 
