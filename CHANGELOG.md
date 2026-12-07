@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.18](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.17...PoC-v1.26.18) (2026-12-07)
+
+
+### Miscellaneous
+
+* **deps:** lock file maintenance ([#371](https://github.com/Mikeys-Tech-Lab/poc/issues/371)) ([81cce36](https://github.com/Mikeys-Tech-Lab/poc/commit/81cce360c04deb0978968b8accb739221bfcad66))
+
 ## [1.26.17](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.16...PoC-v1.26.17) (2026-12-07)
 
 
