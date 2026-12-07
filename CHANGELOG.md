@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.16](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.15...PoC-v1.26.16) (2026-12-07)
+
+
+### Miscellaneous
+
+* **deps:** update dependency astro to v7.4.7 [security] ([#373](https://github.com/Mikeys-Tech-Lab/poc/issues/373)) ([da0406b](https://github.com/Mikeys-Tech-Lab/poc/commit/da0406b402d39270425053ba166fec3134461f6e))
+
 ## [1.26.15](https://github.com/Mikeys-Tech-Lab/poc/compare/PoC-v1.26.14...PoC-v1.26.15) (2026-12-07)
 
 
